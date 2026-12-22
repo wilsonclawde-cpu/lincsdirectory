@@ -971,3 +971,9 @@ ul.svc.card-svc{margin:.1rem 0 .3rem}
 .m-gal i{display:block;aspect-ratio:4/3;border-radius:6px;background:linear-gradient(135deg,var(--green),var(--moss));opacity:.85}
 .m-gal.big{margin-top:.3rem;gap:.45rem}
 .m-gal.big i{border-radius:10px}
+
+/* v18 (2026-12-22): portrait photos keep their framing: a tall hero, and a gallery that is mostly portrait shows whole photos (no crop). */
+.profile-photo.tall{aspect-ratio:3/4;max-height:40rem;background:var(--soft)}
+.profile-photo.tall img{object-fit:contain}
+.gallery.tall a{aspect-ratio:3/4}
+.gallery.tall img{object-fit:contain}
